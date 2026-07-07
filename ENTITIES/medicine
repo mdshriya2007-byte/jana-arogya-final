@@ -1,0 +1,41 @@
+                                                                                                                     {
+  "name": "Medicine",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "generic_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "hospital_id": {
+      "type": "string"
+    },
+    "hospital_name": {
+      "type": "string"
+    },
+    "quantity_available": {
+      "type": "number"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "is_available": {
+      "type": "boolean",
+      "default": true
+    },
+    "price": {
+      "type": "number",
+      "default": 0
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

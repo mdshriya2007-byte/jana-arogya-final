@@ -1,0 +1,40 @@
+                                                                                                                         {
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "reviewer_name": {
+      "type": "string"
+    },
+    "reviewer_id": {
+      "type": "string"
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "doctor",
+        "hospital"
+      ]
+    },
+    "target_id": {
+      "type": "string"
+    },
+    "target_name": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "number"
+    },
+    "comment": {
+      "type": "string"
+    },
+    "is_anonymous": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "target_type",
+    "target_id",
+    "rating"
+  ]
+}

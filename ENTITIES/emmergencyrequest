@@ -1,0 +1,55 @@
+                                                                                                       {
+  "name": "EmergencyRequest",
+  "type": "object",
+  "properties": {
+    "patient_name": {
+      "type": "string"
+    },
+    "patient_phone": {
+      "type": "string"
+    },
+    "patient_id": {
+      "type": "string"
+    },
+    "emergency_type": {
+      "type": "string",
+      "enum": [
+        "ambulance",
+        "accident",
+        "cardiac",
+        "breathing",
+        "other"
+      ],
+      "default": "other"
+    },
+    "location": {
+      "type": "string"
+    },
+    "latitude": {
+      "type": "number"
+    },
+    "longitude": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "requested",
+        "dispatched",
+        "en_route",
+        "resolved"
+      ],
+      "default": "requested"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "assigned_hospital": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "patient_name",
+    "emergency_type"
+  ]
+}

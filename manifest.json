@@ -1,0 +1,15 @@
+{
+  "short_name": "Jana Arogya",
+  "name": "Jana Arogya Healthcare App",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://base44.com/logo_v2.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    }
+  ]
+}

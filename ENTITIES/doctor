@@ -1,0 +1,83 @@
+                                                                                                                           {
+  "name": "Doctor",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "specialization": {
+      "type": "string"
+    },
+    "hospital_id": {
+      "type": "string",
+      "description": "Reference to Hospital"
+    },
+    "hospital_name": {
+      "type": "string"
+    },
+    "qualification": {
+      "type": "string"
+    },
+    "experience_years": {
+      "type": "number"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "is_available": {
+      "type": "boolean",
+      "default": true
+    },
+    "available_days": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "available_time_start": {
+      "type": "string"
+    },
+    "available_time_end": {
+      "type": "string"
+    },
+    "max_patients_per_day": {
+      "type": "number",
+      "default": 30
+    },
+    "consultation_fee": {
+      "type": "number",
+      "default": 0
+    },
+    "rating": {
+      "type": "number",
+      "default": 0
+    },
+    "total_reviews": {
+      "type": "number",
+      "default": 0
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "user_id": {
+      "type": "string",
+      "description": "Linked user account"
+    }
+  },
+  "required": [
+    "name",
+    "department"
+  ]
+}
